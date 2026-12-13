@@ -27,6 +27,8 @@ This solution deploys an Azure Logic App that:
 
 ## Quickstart
 
+Inspect the [sample Teams notification](assets/teams-notification.svg) and [deployment parameters](azuredeploy.parameters.json). Copy the parameters to `pilot.local.parameters.json` before editing the placeholders. Run `python tests/check_template.py` from the repository root to check the template and sample parameters without deploying a Logic App or sending a message.
+
 Get the source locally:
 
 ```bash
